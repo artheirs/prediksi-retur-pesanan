@@ -1,0 +1,140 @@
+{
+  "nama_model": "Logistic Regression",
+  "fitur": [
+    "support_contact_count",
+    "survey_satisfaction_score",
+    "order_amount_hike_pct",
+    "customer_rating",
+    "warehouse_processing_hours",
+    "promised_delivery_days",
+    "account_age_months",
+    "order_priority",
+    "customer_segment",
+    "delivery_status",
+    "shipping_method"
+  ],
+  "jumlah_latih": 15326,
+  "jumlah_uji": 3832,
+  "metrik_uji": {
+    "accuracy": 0.8507,
+    "precision": 0.6852,
+    "recall": 0.7453,
+    "f1": 0.714
+  },
+  "kepentingan_fitur": [
+    {
+      "fitur": "support_contact_count",
+      "nilai": 0.258
+    },
+    {
+      "fitur": "order_amount_hike_pct",
+      "nilai": 0.0886
+    },
+    {
+      "fitur": "survey_satisfaction_score",
+      "nilai": 0.0813
+    },
+    {
+      "fitur": "customer_rating",
+      "nilai": 0.0192
+    },
+    {
+      "fitur": "delivery_status",
+      "nilai": 0.0013
+    },
+    {
+      "fitur": "promised_delivery_days",
+      "nilai": 0.0013
+    },
+    {
+      "fitur": "shipping_method",
+      "nilai": 0.0013
+    },
+    {
+      "fitur": "account_age_months",
+      "nilai": 0.0007
+    },
+    {
+      "fitur": "customer_segment",
+      "nilai": 0.0002
+    },
+    {
+      "fitur": "warehouse_processing_hours",
+      "nilai": -0.0001
+    },
+    {
+      "fitur": "order_priority",
+      "nilai": -0.0007
+    }
+  ],
+  "asal_kolom": [
+    "support_contact_count",
+    "survey_satisfaction_score",
+    "order_amount_hike_pct",
+    "customer_rating",
+    "warehouse_processing_hours",
+    "promised_delivery_days",
+    "account_age_months",
+    "survey_satisfaction_score",
+    "order_amount_hike_pct",
+    "customer_rating",
+    "warehouse_processing_hours",
+    "promised_delivery_days",
+    "order_priority",
+    "order_priority",
+    "order_priority",
+    "order_priority",
+    "order_priority",
+    "customer_segment",
+    "customer_segment",
+    "customer_segment",
+    "customer_segment",
+    "customer_segment",
+    "delivery_status",
+    "delivery_status",
+    "delivery_status",
+    "delivery_status",
+    "delivery_status",
+    "shipping_method",
+    "shipping_method",
+    "shipping_method",
+    "shipping_method",
+    "shipping_method",
+    "shipping_method"
+  ],
+  "rata_rata_olahan": [
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    0.0,
+    0.289834,
+    0.147266,
+    0.441146,
+    0.028775,
+    0.092979,
+    0.585802,
+    0.11549,
+    0.074122,
+    0.194376,
+    0.03021,
+    0.035299,
+    0.855409,
+    0.00013,
+    0.079408,
+    0.029753,
+    0.112423,
+    0.186219,
+    0.306212,
+    0.034256,
+    0.33192,
+    0.02897
+  ]
+}
